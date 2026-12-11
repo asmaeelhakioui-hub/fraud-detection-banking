@@ -1,19 +1,22 @@
 export PYTHONPATH := src:.
+PYTHON ?= python3
+
+.PHONY: install train api dashboard stream test
 
 install:
-	pip install -r requirements.txt
+	$(PYTHON) -m pip install -r requirements.txt
 
 train:
-	python -m fraud.train
+	$(PYTHON) -m fraud.train
 
 api:
-	uvicorn api.main:app --reload --port 8000
+	$(PYTHON) -m uvicorn api.main:app --reload --port 8000
 
 dashboard:
-	streamlit run app/dashboard.py
+	$(PYTHON) -m streamlit run app/dashboard.py
 
 stream:
-	python scripts/stream_simulator.py --with-frauds --limit 1500
+	$(PYTHON) scripts/stream_simulator.py --with-frauds --limit 1500
 
 test:
-	pytest -q
+	$(PYTHON) -m pytest -q
