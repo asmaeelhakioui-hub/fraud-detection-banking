@@ -1,0 +1,41 @@
+{
+  "production_model": "XGBoost",
+  "review_cost": 5.0,
+  "test_period": {
+    "transactions": 56962,
+    "frauds": 75,
+    "fraud_amount": 7729.26
+  },
+  "roc_auc": 0.9794,
+  "pr_auc": 0.8034,
+  "cost_tuned_threshold": {
+    "threshold": 0.8338,
+    "tp": 57,
+    "fp": 7,
+    "fn": 18,
+    "tn": 56880,
+    "precision": 0.8906,
+    "recall": 0.76,
+    "fraud_amount_total": 7729.26,
+    "fraud_amount_caught": 5090.99,
+    "total_cost": 2958.27,
+    "baseline_cost": 7729.26,
+    "savings": 4770.99,
+    "savings_pct": 0.6173
+  },
+  "default_threshold_0_5": {
+    "threshold": 0.5,
+    "tp": 57,
+    "fp": 9,
+    "fn": 18,
+    "tn": 56878,
+    "precision": 0.8636,
+    "recall": 0.76,
+    "fraud_amount_total": 7729.26,
+    "fraud_amount_caught": 5090.99,
+    "total_cost": 2968.27,
+    "baseline_cost": 7729.26,
+    "savings": 4760.99,
+    "savings_pct": 0.616
+  }
+}

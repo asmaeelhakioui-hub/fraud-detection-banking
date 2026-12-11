@@ -1,0 +1,6 @@
+modèle,type,roc_auc,pr_auc,precision,recall,alertes,fraudes_detectees,fraudes_ratees,cout_test,economie_test,economie_pct,pr_auc_val,cout_val,seuil
+XGBoost,supervisé,0.9794,0.8034,0.8906,0.76,64,57,18,2958.27,4770.99,0.6173,0.7784,4704.86,0.8338
+Régression logistique,supervisé,0.9815,0.7784,0.9615,0.6667,52,50,25,3275.73,4453.53,0.5762,0.757,4746.86,1.0
+LightGBM,supervisé,0.8816,0.7283,0.8615,0.7467,65,56,19,2727.01,5002.25,0.6472,0.7088,4700.86,0.9995
+Autoencodeur,non supervisé,0.9633,0.1488,0.1856,0.6533,264,49,26,4294.28,3434.98,0.4444,0.0672,6932.45,3.7501
+Isolation Forest,non supervisé,0.9525,0.0421,0.0418,0.6267,1125,47,28,8795.34,-1066.08,-0.1379,0.0222,9683.81,0.5397

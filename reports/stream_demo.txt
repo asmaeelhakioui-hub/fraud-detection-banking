@@ -1,0 +1,77 @@
+[ALERTE] t=   146022s      1.18 €  p=1.000  VRAIE FRAUDE  | raisons : V14 (+5.15), V4 (+1.73), V17 (+1.66)
+[RATÉE ] t=   146026s      2.22 €  p=0.078
+[ALERTE] t=   146179s      0.77 €  p=0.999  VRAIE FRAUDE  | raisons : V14 (+5.71), V4 (+1.94), V10 (+1.48)
+[ALERTE] t=   146344s     94.82 €  p=1.000  VRAIE FRAUDE  | raisons : V14 (+4.75), V17 (+2.29), V10 (+1.35)
+[RATÉE ] t=   146998s      8.00 €  p=0.010
+[ALERTE] t=   147501s    996.27 €  p=0.926  VRAIE FRAUDE  | raisons : V17 (+3.17), V4 (+1.85), V12 (+1.01)
+[ALERTE] t=   148028s      0.00 €  p=1.000  VRAIE FRAUDE  | raisons : V14 (+5.04), V4 (+1.69), V17 (+1.59)
+[ALERTE] t=   148053s      1.59 €  p=0.999  VRAIE FRAUDE  | raisons : V14 (+5.67), V4 (+1.97), V10 (+1.25)
+[ALERTE] t=   148053s      1.59 €  p=0.999  VRAIE FRAUDE  | raisons : V14 (+5.67), V4 (+1.97), V10 (+1.25)
+[ALERTE] t=   148074s      0.00 €  p=0.987  VRAIE FRAUDE  | raisons : V14 (+5.16), V4 (+1.81), V10 (+1.20)
+[ALERTE] t=   148468s      0.76 €  p=1.000  VRAIE FRAUDE  | raisons : V14 (+4.65), V17 (+2.18), V4 (+1.71)
+[ALERTE] t=   148476s      0.76 €  p=0.999  VRAIE FRAUDE  | raisons : V14 (+4.49), V17 (+1.87), V4 (+1.27)
+[ALERTE] t=   148479s    122.68 €  p=1.000  VRAIE FRAUDE  | raisons : V14 (+4.67), V17 (+2.21), V4 (+1.33)
+[ALERTE] t=   149096s      0.00 €  p=0.999  VRAIE FRAUDE  | raisons : V14 (+5.75), V4 (+1.93), V10 (+1.33)
+[ALERTE] t=   149236s      1.00 €  p=0.929  VRAIE FRAUDE  | raisons : V14 (+4.95), V4 (+1.55), V10 (+1.20)
+[ALERTE] t=   149582s      1.10 €  p=0.999  VRAIE FRAUDE  | raisons : V14 (+4.82), V17 (+1.68), V10 (+1.21)
+[ALERTE] t=   149640s      2.00 €  p=0.996  VRAIE FRAUDE  | raisons : V14 (+6.02), V4 (+1.51), V10 (+1.29)
+[RATÉE ] t=   149676s     17.39 €  p=0.029
+[ALERTE] t=   150138s     50.00 €  p=1.000  VRAIE FRAUDE  | raisons : V14 (+5.50), V17 (+2.23), V10 (+1.21)
+[RATÉE ] t=   150139s    237.26 €  p=0.146
+[RATÉE ] t=   150494s      1.00 €  p=0.058
+[ALERTE] t=   150949s      9.29 €  p=0.955  VRAIE FRAUDE  | raisons : V14 (+5.80), V10 (+1.15), V4 (+0.98)
+[ALERTE] t=   151029s     10.70 €  p=1.000  VRAIE FRAUDE  | raisons : V14 (+4.98), V17 (+2.30), V10 (+1.21)
+[ALERTE] t=   151916s      0.01 €  p=1.000  VRAIE FRAUDE  | raisons : V14 (+4.41), V17 (+1.92), V12 (+1.16)
+[ALERTE] t=   151972s     57.73 €  p=0.998  VRAIE FRAUDE  | raisons : V14 (+4.78), V17 (+2.18), V10 (+1.24)
+[ALERTE] t=   152036s      1.00 €  p=1.000  VRAIE FRAUDE  | raisons : V14 (+5.10), V17 (+1.59), V4 (+1.57)
+[ALERTE] t=   152058s      1.00 €  p=1.000  VRAIE FRAUDE  | raisons : V14 (+4.73), V17 (+1.79), V4 (+1.49)
+[ALERTE] t=   152098s      1.00 €  p=1.000  VRAIE FRAUDE  | raisons : V14 (+4.67), V17 (+1.84), V4 (+1.50)
+[ALERTE] t=   152165s      1.00 €  p=1.000  VRAIE FRAUDE  | raisons : V14 (+4.73), V17 (+1.84), V4 (+1.64)
+[ALERTE] t=   152307s      1.00 €  p=1.000  VRAIE FRAUDE  | raisons : V14 (+4.69), V17 (+1.86), V4 (+1.71)
+[RATÉE ] t=   152710s      2.47 €  p=0.000
+[RATÉE ] t=   152802s    357.95 €  p=0.001
+[ALERTE] t=   153653s    247.86 €  p=0.996  VRAIE FRAUDE  | raisons : V17 (+3.23), V12 (+1.18), V4 (+0.98)
+[ALERTE] t=   153761s     51.37 €  p=1.000  VRAIE FRAUDE  | raisons : V14 (+5.13), V17 (+2.13), V10 (+1.29)
+[ALERTE] t=   153875s      0.00 €  p=0.999  VRAIE FRAUDE  | raisons : V14 (+5.74), V4 (+2.05), V10 (+1.33)
+[ALERTE] t=   154181s      0.76 €  p=0.870  VRAIE FRAUDE  | raisons : V14 (+5.58), V4 (-2.05), V17 (+1.96)
+[ALERTE] t=   154278s   1504.93 €  p=0.999  VRAIE FRAUDE  | raisons : V14 (+4.85), V17 (+2.09), V10 (+1.17)
+[RATÉE ] t=   154309s   1096.99 €  p=0.000
+[ALERTE] t=   154493s     35.00 €  p=0.998  VRAIE FRAUDE  | raisons : V14 (+5.17), V17 (+1.97), V10 (+1.12)
+[ALERTE] t=   154599s      6.74 €  p=1.000  VRAIE FRAUDE  | raisons : V14 (+4.98), V17 (+1.89), V4 (+1.70)
+[ALERTE] t=   154657s      0.77 €  p=0.998  VRAIE FRAUDE  | raisons : V14 (+4.85), V4 (+1.71), V17 (+1.69)
+[ALERTE] t=   155054s      0.77 €  p=1.000  VRAIE FRAUDE  | raisons : V14 (+4.96), V17 (+1.72), V4 (+1.66)
+[ALERTE] t=   155359s      0.77 €  p=0.999  VRAIE FRAUDE  | raisons : V14 (+4.90), V17 (+1.76), V4 (+1.67)
+[ALERTE] t=   155535s      3.90 €  p=0.999  VRAIE FRAUDE  | raisons : V14 (+4.74), V17 (+1.97), V4 (+1.67)
+[RATÉE ] t=   155542s      3.14 €  p=0.003
+[RATÉE ] t=   155548s      7.06 €  p=0.021
+[ALERTE] t=   155554s     94.82 €  p=0.999  VRAIE FRAUDE  | raisons : V14 (+4.55), V17 (+2.09), V10 (+1.23)
+[ALERTE] t=   155662s      0.77 €  p=1.000  VRAIE FRAUDE  | raisons : V14 (+4.87), V4 (+1.75), V17 (+1.64)
+[ALERTE] t=   155965s      0.77 €  p=0.999  VRAIE FRAUDE  | raisons : V14 (+5.72), V4 (+1.75), V10 (+1.51)
+[RATÉE ] t=   156685s    187.11 €  p=0.000
+[RATÉE ] t=   156710s      7.59 €  p=0.000
+[ALERTE] t=   157207s      4.97 €  p=0.999  VRAIE FRAUDE  | raisons : V14 (+6.03), V4 (+1.89), V10 (+1.23)
+[ALERTE] t=   157284s      0.77 €  p=0.991  VRAIE FRAUDE  | raisons : V14 (+5.57), V4 (+2.01), V10 (+1.40)
+[ALERTE] t=   158638s    296.00 €  p=0.999  VRAIE FRAUDE  | raisons : V14 (+5.04), V17 (+1.88), V4 (+1.48)
+[ALERTE] t=   159844s     45.51 €  p=0.986  VRAIE FRAUDE  | raisons : V14 (+6.09), V4 (+1.82), V10 (+1.03)
+[ALERTE] t=   160034s      4.90 €  p=0.961  VRAIE FRAUDE  | raisons : V14 (+4.65), V17 (+2.12), V28 (-1.11)
+[ALERTE] t=   160243s    156.00 €  p=0.999  VRAIE FRAUDE  | raisons : V14 (+4.85), V17 (+2.26), V10 (+0.99)
+[ALERTE] t=   160537s      4.69 €  p=1.000  VRAIE FRAUDE  | raisons : V14 (+5.22), V17 (+1.88), V4 (+1.70)
+[ALERTE] t=   160665s      0.77 €  p=0.997  VRAIE FRAUDE  | raisons : V14 (+4.66), V17 (+1.71), V4 (+1.70)
+[RATÉE ] t=   160791s      1.00 €  p=0.000
+[ALERTE] t=   160870s      0.77 €  p=0.998  VRAIE FRAUDE  | raisons : V14 (+4.85), V17 (+1.74), V4 (+1.64)
+[ALERTE] t=   160895s    127.14 €  p=1.000  VRAIE FRAUDE  | raisons : V14 (+4.75), V17 (+2.34), V10 (+1.29)
+[ALERTE] t=   161154s      0.38 €  p=0.998  VRAIE FRAUDE  | raisons : V14 (+4.99), V17 (+2.04), V10 (+1.31)
+[ALERTE] t=   163181s     39.98 €  p=0.915  VRAIE FRAUDE  | raisons : V17 (+3.06), V12 (+1.28), V10 (+1.22)
+[RATÉE ] t=   165132s     12.31 €  p=0.052
+[RATÉE ] t=   165981s      0.00 €  p=0.000
+[ALERTE] t=   166028s     39.90 €  p=0.841  VRAIE FRAUDE  | raisons : V14 (+2.99), V17 (+2.60), V8 (-1.14)
+[RATÉE ] t=   166831s    634.30 €  p=0.004
+[RATÉE ] t=   166883s     19.95 €  p=0.000
+[ALERTE] t=   167338s    349.08 €  p=1.000  VRAIE FRAUDE  | raisons : V14 (+4.38), V17 (+2.42), V10 (+1.24)
+[ALERTE] t=   169142s    390.00 €  p=1.000  VRAIE FRAUDE  | raisons : V14 (+5.03), V17 (+2.26), V10 (+1.37)
+[ALERTE] t=   169347s      0.76 €  p=0.997  VRAIE FRAUDE  | raisons : V14 (+5.51), V17 (+2.03), V10 (+1.40)
+[ALERTE] t=   169351s     77.89 €  p=0.987  VRAIE FRAUDE  | raisons : V14 (+5.55), V17 (+2.40), V4 (-1.74)
+[ALERTE] t=   169966s    245.00 €  p=0.999  VRAIE FRAUDE  | raisons : V14 (+5.26), V17 (+2.26), V10 (+1.31)
+[RATÉE ] t=   170348s     42.53 €  p=0.000
+
+400 transactions | 57 alertes (57 vraies, 0 fausses) | 18 fraudes ratées | latence moyenne 12.5 ms
